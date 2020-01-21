@@ -1,5 +1,5 @@
 ## User collection
-Model: User
+`Model: User`
 
 | field name   | data type    | details|
 | ------------- |:-------------:| -----:|
@@ -18,9 +18,9 @@ _Service provider dashboard note_
 | field name   | data type    | details|
 | ------------- |:-------------:| -----:|
 | `_id`      | ObjectId("") |  |
-| `Shop name`     | string      |   not null |
+| `shop name`     | string      |   not null |
 | `location` | string      |  not null |
-| `Hours of operation` | string      |  not null |
+| `hours of operation` | string      |  not null |
 | `serviceIds` | array      |  |
 
 *NOTE: later when we add ‘house call’ services, can include radius for each service*
@@ -33,8 +33,8 @@ _Service provider dashboard note_
 | field name   | data type    | details|
 | ------------- |:-------------:| -----:|
 | `_id`      | ObjectId("") |  |
-| `Type`     | string      |  not null |
-| `Price` | integer      |  not null |
+| `type`     | string      |  not null |
+| `price` | integer      |  not null |
 
 **[future plans: add radius of travel for house call services]**
 
