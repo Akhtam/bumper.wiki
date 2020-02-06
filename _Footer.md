@@ -1,1 +1,1 @@
-[Checkout Bumper](https://immense-scrubland-89264.herokuapp.com/#/provider-dashboard)
+[Checkout Bumper](http://bumper-ly.herokuapp.com/#/)
